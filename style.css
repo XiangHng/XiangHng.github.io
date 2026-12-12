@@ -3,6 +3,7 @@ body {
     font-family: 'Poppins', sans-serif;
     background: #0f172a;
     color: #e2e8f0;
+    line-height: 1.6;
 }
 
 .container {
@@ -13,6 +14,11 @@ body {
 header {
     text-align: center;
     padding: 60px 20px;
+}
+
+header .sub {
+    font-size: 14px;
+    color: #94a3b8;
 }
 
 .profile-photo {
@@ -49,6 +55,10 @@ h2 {
     padding-bottom: 5px;
 }
 
+a {
+    color: #38bdf8;
+}
+
 .card {
     background: #1e293b;
     padding: 20px;
@@ -62,6 +72,52 @@ h2 {
     background: #334155;
 }
 
+.card h3 {
+    margin-top: 0;
+}
+
+.tags {
+    font-size: 13px;
+    color: #94a3b8;
+    margin: 0 0 8px 0;
+}
+
+.links {
+    margin-bottom: 0;
+}
+
+.links a {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid #38bdf8;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links a:hover {
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+.note {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+}
+
+.grid div {
+    background: #1e293b;
+    padding: 14px;
+    border-radius: 10px;
+    text-align: center;
+}
+
 ul li {
     margin: 10px 0;
 }
@@ -73,29 +129,13 @@ footer {
     color: #94a3b8;
 }
 
-/* 动画 */
-
 .fade-in {
     opacity: 0;
-    transform: translateY(20px);
-    animation: fadeIn 1s ease forwards;
+    transform: translateY(40px);
+    transition: all .8s ease;
 }
 
-@keyframes fadeIn {
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-
-.fade-in{
-    opacity:0;
-    transform:translateY(40px);
-    transition:all .8s ease;
-}
-
-.fade-in.show{
-    opacity:1;
-    transform:translateY(0);
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
 }
