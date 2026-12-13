@@ -41,7 +41,14 @@
     <p class="status"><span class="dot"></span>Seeking an actuarial internship, 12 Apr 2027 &ndash; 29 Aug 2027</p>
     <div class="cta">
         <a class="btn primary" href="#projects">View projects</a>
-        <a class="btn" href="mailto:mohxianghng@gmail.com">Email me</a>
+        <div class="mail">
+            <button class="btn" type="button" aria-haspopup="true" aria-expanded="false">Email me</button>
+            <div class="menu" role="menu" hidden>
+                <a role="menuitem" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohxianghng%40gmail.com&amp;su=Actuarial%20internship%20enquiry" target="_blank" rel="noopener">Open in Gmail</a>
+                <a role="menuitem" href="mailto:mohxianghng@gmail.com?subject=Actuarial%20internship%20enquiry">Open in mail app</a>
+                <button role="menuitem" type="button" data-copy="mohxianghng@gmail.com" data-done="Copied">Copy email address</button>
+            </div>
+        </div>
     </div>
 </header>
 
@@ -67,6 +74,12 @@
 
 <section id="projects" class="reveal">
     <h2>Selected projects</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="gi" aria-pressed="false">GI</button>
+        <button type="button" data-filter="reinsurance" aria-pressed="false">Reinsurance</button>
+        <button type="button" data-filter="capital" aria-pressed="false">Capital</button>
+    </div>
 
     <article class="card" data-focus="gi">
         <div class="card-head">

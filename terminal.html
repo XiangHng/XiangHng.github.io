@@ -38,7 +38,14 @@
     <p class="out ok"><span class="blink">&#9608;</span> open to internship: 12 Apr 2027 &ndash; 29 Aug 2027</p>
     <div class="cta">
         <a class="btn primary" href="#projects">./projects</a>
-        <a class="btn" href="mailto:mohxianghng@gmail.com">mail --to dylan</a>
+        <div class="mail">
+            <button class="btn" type="button" aria-haspopup="true" aria-expanded="false">mail --to dylan</button>
+            <div class="menu" role="menu" hidden>
+                <a role="menuitem" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohxianghng%40gmail.com&amp;su=Actuarial%20internship%20enquiry" target="_blank" rel="noopener">&gt; open gmail</a>
+                <a role="menuitem" href="mailto:mohxianghng@gmail.com?subject=Actuarial%20internship%20enquiry">&gt; open mail app</a>
+                <button role="menuitem" type="button" data-copy="mohxianghng@gmail.com" data-done="copied">&gt; copy address</button>
+            </div>
+        </div>
     </div>
 </header>
 
@@ -63,6 +70,12 @@
 
 <section id="projects" class="reveal">
     <h2><span class="p">$</span> ls projects/</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true">all</button>
+        <button type="button" data-filter="gi" aria-pressed="false">gi</button>
+        <button type="button" data-filter="reinsurance" aria-pressed="false">reinsurance</button>
+        <button type="button" data-filter="capital" aria-pressed="false">capital</button>
+    </div>
 
     <article class="card" data-focus="gi">
         <h3>motor-insurance-pricing</h3>
