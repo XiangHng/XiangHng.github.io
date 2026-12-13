@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>dylan@xianghng:~ | Actuarial Science &amp; Risk Analytics</title>
+    <meta name="description" content="Actuarial science student focused on P&amp;C pricing, reinsurance, reserving and capital modelling. Terminal-style portfolio.">
+    <meta name="theme-color" content="#0a0e0c">
+    <link rel="canonical" href="https://xianghng.github.io/terminal.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="terminal.css">
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="topbar" aria-label="Primary">
+    <span class="prompt-mini">dylan@xianghng:~$</span>
+    <div class="links">
+        <a href="#about">about</a>
+        <a href="#projects">projects</a>
+        <a href="#experience">exp</a>
+        <a href="#contact">contact</a>
+    </div>
+    <a class="switch" href="index.html" title="Switch to clean view">[ light ]</a>
+</nav>
+
+<main id="main">
+
+<header id="top" class="hero reveal">
+    <pre class="ascii" aria-hidden="true">  ____  __  ____  __ _  _
+ |  _ \|  \/  \ \/ /| || |
+ | | | | |\/| |\  / | __ |
+ | |_| | |  | |/  \ | || |
+ |____/|_|  |_/_/\_\|_||_|</pre>
+    <h1>Dylan Moh Xiang Hng</h1>
+    <p class="cmd"><span class="p">$</span> whoami</p>
+    <p class="out">actuarial science student / risk modeller / Kuala Lumpur, MY</p>
+    <p class="cmd"><span class="p">$</span> cat status.txt</p>
+    <p class="out ok"><span class="blink">&#9608;</span> open to internship: 12 Apr 2027 &ndash; 29 Aug 2027</p>
+    <div class="cta">
+        <a class="btn primary" href="#projects">./projects</a>
+        <a class="btn" href="mailto:mohxianghng@gmail.com">mail --to dylan</a>
+    </div>
+</header>
+
+<section id="about" class="reveal">
+    <h2><span class="p">$</span> cat about.md</h2>
+    <p>
+        BSc (Hons) Actuarial Science at Asia Pacific University, dual degree with De Montfort University, UK.
+        I model extreme uncertainty in insurance and financial systems and document what each model can and cannot show.
+    </p>
+    <ul class="chips" aria-label="Skills and focus">
+        <li>gi-pricing</li>
+        <li>reinsurance</li>
+        <li>reserving</li>
+        <li>capital/erm</li>
+        <li>cat-risk</li>
+        <li>python</li>
+        <li>r</li>
+        <li>sql</li>
+        <li>excel</li>
+    </ul>
+</section>
+
+<section id="projects" class="reveal">
+    <h2><span class="p">$</span> ls projects/</h2>
+
+    <article class="card" data-focus="gi">
+        <h3>motor-insurance-pricing</h3>
+        <p class="tags">[python] [r] [excel]</p>
+        <p>111,617 real motor policies (CAS Asia Summer Program). GLM, GAM, elastic net and gradient boosting with five-fold CV. Python, R and Excel scoring matched on 10,000 quotes and 216 scenarios.</p>
+        <a class="more" href="https://github.com/XiangHng/Motor-Insurance-Pricing" target="_blank" rel="noopener">&gt; open repo</a>
+    </article>
+
+    <article class="card" data-focus="reinsurance">
+        <h3>reins-lab</h3>
+        <p class="tags">[python]</p>
+        <p>2,167 Danish fire claims, EVT tails, six coverage options, 50,000 simulated years per model. Similar holdout scores, very different extreme annual-loss estimates.</p>
+        <a class="more" href="https://github.com/XiangHng/reins-lab" target="_blank" rel="noopener">&gt; open repo</a>
+    </article>
+
+    <article class="card" data-focus="gi">
+        <h3>reserving-evidence-lab</h3>
+        <p class="tags">[r] [python] [streamlit]</p>
+        <p>Chain Ladder variants, Tweedie GLM and LightGBM on CAS Schedule P with point-in-time eligibility to avoid leakage. Credibility Chain Ladder had the lowest median WAPE in all three lines.</p>
+        <a class="more" href="https://github.com/XiangHng/Reserving-Evidence-Lab-A-Reproducible-Actuarial-Methods-Comparison" target="_blank" rel="noopener">&gt; open repo</a>
+    </article>
+
+    <article class="card" data-focus="reinsurance capital">
+        <h3>insurance-capital-model-uncertainty</h3>
+        <p class="tags">[python]</p>
+        <p>How model and parameter uncertainty move annual VaR 99.5%. Nominal 90% bootstrap intervals covered only 85.5% and 83.5% in two synthetic worlds.</p>
+        <a class="more" href="https://github.com/mohxianghng-creator/insurance-capital-model-uncertainty" target="_blank" rel="noopener">&gt; open repo</a>
+    </article>
+
+    <article class="card" data-focus="capital">
+        <h3>solvent-but-illiquid</h3>
+        <p class="tags">[python]</p>
+        <p>Daily cash and asset model for catastrophe claims. On 3,000 held-out runs: 5 payment failures for a tuned base-stock rule vs 151 for MPC, same initial cash.</p>
+        <a class="more" href="https://github.com/mohxianghng-creator/solvent-but-illiquid" target="_blank" rel="noopener">&gt; open repo</a>
+    </article>
+
+    <details class="fold">
+        <summary>ls -a  # more work &amp; ideas</summary>
+        <ul class="plain">
+            <li><strong>marine-pricing</strong> Excel model on AIG open data, risk-based technical premiums.</li>
+            <li><strong>cat-risk-simulator</strong> EVT, t-copula, Monte Carlo, loss layering.</li>
+            <li><strong>reins-pricing-engine</strong> Quota share, surplus, excess-of-loss.</li>
+            <li><strong>capital-erm-sim</strong> Stochastic balance sheet, SCR, stress tests.</li>
+            <li><strong>climate-cat-analytics</strong> Catastrophe losses under 2030&ndash;2100 scenarios.</li>
+            <li><strong>rates-inflation</strong> Central bank policy and inflation.</li>
+            <li><strong>bank-liquidity-model</strong> Bank liquidity under stress.</li>
+        </ul>
+    </details>
+</section>
+
+<section id="experience" class="reveal">
+    <h2><span class="p">$</span> git log --roles</h2>
+    <ul class="timeline">
+        <li><span class="when">2026-03 &rarr; now</span><span><strong>CAS ARECA</strong> Technical Editor, Class of 2026</span></li>
+        <li><span class="when">2026-05 &rarr; 2027-04</span><span><strong>Casualty Actuarial Society</strong> Graduator Asia Summer Program Delegate</span></li>
+        <li><span class="when">2026-02 &rarr; now</span><span><strong>APU</strong> Part-time Quantitative Research Assistant</span></li>
+        <li><span class="when">2025-10 &rarr; 2026-09</span><span><strong>Malaysian Actuarial Student Assoc.</strong> Corporate Relations Officer</span></li>
+        <li><span class="when">2025-09 &rarr; 2026-07</span><span><strong>APU Mathematics Club</strong> President</span></li>
+        <li><span class="when">2025-07 &rarr; now</span><span><strong>Singapore Actuarial Society</strong> Disciplinary Scheme Task Force</span></li>
+    </ul>
+    <p class="note"># CAS Exam 5 registered Sept 2027. IFoA CB1, CB2, CM1, CM2, CS1, CS2 exemptions anticipated on graduation. Preparing CP2, CP3.</p>
+</section>
+
+<section id="contact" class="reveal">
+    <h2><span class="p">$</span> cat contact.txt</h2>
+    <ul class="contact">
+        <li><span>email</span><a href="mailto:mohxianghng@gmail.com">mohxianghng@gmail.com</a></li>
+        <li><span>linkedin</span><a href="https://www.linkedin.com/in/xiang-hng-moh-dylankaimoh" target="_blank" rel="noopener">xiang-hng-moh-dylankaimoh</a></li>
+        <li><span>github</span><a href="https://github.com/XiangHng" target="_blank" rel="noopener">XiangHng</a></li>
+        <li><span>github2</span><a href="https://github.com/mohxianghng-creator" target="_blank" rel="noopener">mohxianghng-creator</a></li>
+    </ul>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Dylan Moh Xiang Hng &middot; <a href="index.html">exit to clean view</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

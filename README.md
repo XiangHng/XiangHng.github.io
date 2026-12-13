@@ -1,47 +1,25 @@
-# Moh Xiang Hng | Actuarial & Data
-`Actuarial Science student at APU | Passionate about risk management, financial modelling, and insurance analytics.`
+# Dylan Moh Xiang Hng | Actuarial Science & Risk Analytics
 
-Welcome to my personal website repository.
+Personal website for https://xianghng.github.io/
 
-🌐 Live Site: https://mohxianghng-creator.github.io/
+Two views of the same content:
 
----
+| View | File | Style |
+|------|------|-------|
+| Clean | `index.html` + `style.css` | Light, professional |
+| Terminal | `terminal.html` + `terminal.css` | Dark, monospace, command-line style |
 
-## 👤 About Me
-I am an actuarial student with strong interest in:
-- Data Science
-- Risk Analytics
-- Financial & Economic Systems
+Both use `script.js` for the scroll reveal. Each page links to the other.
 
-I aim to build analytical skills and apply them to real-world problems, especially in finance and risk.
+## Deploy
 
----
+GitHub Pages serves a user site only from a repository named `XiangHng.github.io`. Copy these files to the root of that repository and push to the default branch.
 
-## 📊 Projects
-Here are some areas I am currently exploring:
+## Profile photo
 
-- Interest Rate & Inflation Analysis  
-- Financial Modeling  
-- Data Analysis & Statistical Modelling 
+Put a square `profile.jpg` next to `index.html`. Without it, the clean view shows the initials "DM".
 
-(More projects will be added soon)
+## Contact
 
----
-
-## 🛠️ Skills
-- Python & R (Data Analysis)
-- Excel / Financial Modeling
-- Power BI
-- SQL & VBA
-
----
-
-## 🎯 Goals
-- Build strong portfolio in actuarial & data field  
-- Explore opportunities internationally  
-
----
-
-## 📬 Contact
-- GitHub: https://github.com/mohxianghng-creator
 - Email: mohxianghng@gmail.com
+- GitHub: https://github.com/XiangHng
