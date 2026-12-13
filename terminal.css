@@ -38,12 +38,15 @@ a:hover { color: var(--green); }
 .topbar {
     position: sticky; top: 0; z-index: 10;
     display: flex; align-items: center; gap: 18px;
-    padding: 10px max(18px, calc((100% - 780px) / 2));
+    padding: 10px max(18px, calc((100% - 740px) / 2));
     padding-top: calc(10px + env(safe-area-inset-top));
-    background: rgba(10, 14, 12, .88);
-    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--line);
     font-size: 13px;
+}
+.topbar::before {
+    content: ''; position: absolute; inset: 0; z-index: -1;
+    background: rgba(10, 14, 12, .88);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
 }
 .prompt-mini { color: var(--green); white-space: nowrap; }
 .topbar .links { display: flex; gap: 2px; margin-left: auto; }
@@ -95,7 +98,7 @@ section > p { margin: 0 0 16px; }
 .fold summary:hover, .fold[open] summary { color: var(--green); }
 .plain { list-style: none; margin: 0; padding: 0 18px 8px; }
 .plain li { padding: 10px 0; border-top: 1px dashed var(--line); font-size: 13.5px; color: var(--muted); }
-.plain strong { color: var(--ink); font-weight: 500; margin-right: 1ch; }
+.plain strong { color: var(--ink); font-weight: 500; }
 
 /* Timeline */
 .timeline { list-style: none; margin: 0 0 20px; padding: 0; }

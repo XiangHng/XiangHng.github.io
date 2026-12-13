@@ -36,12 +36,16 @@ a:hover { text-decoration-color: currentColor; }
 .topbar {
     position: sticky; top: 0; z-index: 10;
     display: flex; align-items: center; gap: 20px;
-    padding: 12px max(20px, calc((100% - 760px) / 2));
+    padding: 12px max(20px, calc((100% - 720px) / 2));
     padding-top: calc(12px + env(safe-area-inset-top));
+    border-bottom: 1px solid var(--line);
+}
+/* blur lives on a pseudo-element so it does not trap the fixed mobile nav */
+.topbar::before {
+    content: ''; position: absolute; inset: 0; z-index: -1;
     background: rgba(251, 250, 247, .85);
     -webkit-backdrop-filter: saturate(160%) blur(12px);
     backdrop-filter: saturate(160%) blur(12px);
-    border-bottom: 1px solid var(--line);
 }
 .brand { font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: .04em; color: var(--ink); text-decoration: none; }
 .topbar .links { display: flex; gap: 4px; margin-left: auto; }
